@@ -1,8 +1,9 @@
 # DevEvent
 
 A site for finding developer events: browse hackathons, meetups and conferences, open one to
-see its agenda, and book a place with your email. I built it to learn Next.js 16 with a
-database behind it.
+see its agenda, and book a place with your email. I built it by following JavaScript Mastery's
+[Next.js 16 crash course](https://github.com/adrianhajdin/dev-events-nextjs16-crash-course),
+to learn Next.js 16 with a database behind it.
 
 **Live:** <https://dev-events-nextjs16.vercel.app>
 
