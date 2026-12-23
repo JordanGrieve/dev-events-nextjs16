@@ -47,7 +47,7 @@ CLOUDINARY_URL=cloudinary://key:secret@cloud_name
 | --- | --- |
 | `MONGODB_URI` | Everything. Without it the pages can't load any events, and `npm run build` fails |
 | `NEXT_PUBLIC_BASE_URL` | The pages, which load events from the app's own API |
-| `NEXT_PUBLIC_POSTHOG_KEY` | Analytics |
+| `NEXT_PUBLIC_POSTHOG_KEY` | Analytics. It must belong to a PostHog project in the EU region |
 | `CLOUDINARY_URL` | Uploading an image when an event is added |
 
 Then start it and open http://localhost:3000:
